@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Non-Technical Founder's Glossary: 20 Software Terms That Matter in a Vendor Contract · Datreon</title>
+  <meta name="description" content="SLA, IP assignment, source escrow, acceptance criteria — a plain-English glossary of the 20 software contract terms that actually protect you, and why each one matters." />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#F2F2F0" />
+  <link rel="canonical" href="https://datreon.tech/blog/software-terms-vendor-contract" />
+
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" href="/assets/datreon-icon.png" />
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Datreon" />
+  <meta property="og:title" content="A Non-Technical Founder's Glossary: 20 Software Terms That Matter in a Vendor Contract" />
+  <meta property="og:description" content="SLA, IP assignment, source escrow, acceptance criteria — a plain-English glossary of the 20 software contract terms that actually protect you." />
+  <meta property="og:url" content="https://datreon.tech/blog/software-terms-vendor-contract" />
+  <meta property="og:image" content="https://datreon.tech/assets/og-image.png" />
+  <meta property="article:published_time" content="2026-11-09" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="A Non-Technical Founder's Glossary: 20 Software Terms That Matter in a Vendor Contract" />
+  <meta name="twitter:image" content="https://datreon.tech/assets/og-image.png" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/css/style.css?v=31" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "A Non-Technical Founder's Glossary: 20 Software Terms That Matter in a Vendor Contract",
+    "description": "SLA, IP assignment, source escrow, acceptance criteria — a plain-English glossary of the 20 software contract terms that actually protect you, and why each one matters.",
+    "datePublished": "2026-11-09",
+    "dateModified": "2026-11-09",
+    "url": "https://datreon.tech/blog/software-terms-vendor-contract",
+    "image": "https://datreon.tech/assets/og-image.png",
+    "author": { "@type": "Organization", "name": "Datreon", "url": "https://datreon.tech/" },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Datreon",
+      "logo": { "@type": "ImageObject", "url": "https://datreon.tech/assets/datreon-icon.png" }
+    },
+    "mainEntityOfPage": { "@type": "WebPage", "@id": "https://datreon.tech/blog/software-terms-vendor-contract" }
+  }
+  </script>
+</head>
+<body class="theme-light">
+
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="legal-nav">
+    <div class="container legal-nav__inner">
+      <a href="/" class="nav__brand">
+        <img class="nav__mark" src="/assets/datreon-icon.png" alt="" />
+        <img class="nav__wordmark" src="/assets/datreon-wordmark.png" alt="Datreon" />
+      </a>
+      <a href="/blog" class="legal-nav__back"><span aria-hidden="true">←</span> All insights</a>
+    </div>
+  </header>
+
+  <main class="legal">
+    <div class="container legal__inner">
+      <div class="post__watermark" aria-hidden="true"><img src="/assets/datreon-icon.png" alt="" /></div>
+      <p class="eyebrow">Engineering</p>
+      <h1 class="legal__title">20 Software Contract Terms Every Founder Should Understand</h1>
+      <div class="post__meta">
+        <span class="post__cat">Datreon</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>November 9, 2026</span>
+        <span class="dot" aria-hidden="true">·</span>
+        <span>7 min read</span>
+      </div>
+
+      <p class="legal__lead">You don't need a law degree to buy software well. You need to recognize the twenty terms that quietly decide who owns what, who's on the hook when something breaks, and how painful it is to leave — before you sign, not after.</p>
+
+      <div class="legal__body">
+        <p>Most software vendor contracts are written by lawyers, for lawyers, and then handed to a founder or program manager who has thirty minutes to read them before a deal needs to close. That's how clauses that matter enormously — who owns the code, what happens if the vendor vanishes, what "support" actually means — get skimmed past in favor of the price on page one.</p>
+
+        <p>None of this requires a legal background. It requires knowing what to look for. This is the glossary we wish every buyer had before their first vendor contract.</p>
+
+        <h2>Where these terms actually live in a contract</h2>
+
+        <p>Most software agreements follow the same rough shape, whether they're two pages or forty. Knowing which section to read closely — and which terms live there — makes the document far less intimidating.</p>
+
+        <figure class="post__figure">
+          <svg viewBox="0 0 720 300" role="img" aria-labelledby="figA-t figA-d" xmlns="http://www.w3.org/2000/svg" font-family="'JetBrains Mono', ui-monospace, monospace">
+            <title id="figA-t">Where key contract terms live inside a typical vendor agreement</title>
+            <desc id="figA-d">Five sections of a software contract, each with its own category of terms: scope and delivery, payment and term, ownership and IP, service and support, and risk and protection.</desc>
+            <g font-size="12" text-anchor="middle">
+              <rect x="0" y="12" width="180" height="42" rx="8" fill="#2F7FD1"/>
+              <text x="90" y="38" fill="#FFFFFF">Scope &amp; Delivery</text>
+              <rect x="0" y="60" width="180" height="42" rx="8" fill="#F5C53A"/>
+              <text x="90" y="86" fill="#111111">Payment &amp; Term</text>
+              <rect x="0" y="108" width="180" height="42" rx="8" fill="#5B54E0"/>
+              <text x="90" y="134" fill="#FFFFFF">Ownership &amp; IP</text>
+              <rect x="0" y="156" width="180" height="42" rx="8" fill="#0F9C8B"/>
+              <text x="90" y="182" fill="#FFFFFF">Service &amp; Support</text>
+              <rect x="0" y="204" width="180" height="42" rx="8" fill="#ED6A4C"/>
+              <text x="90" y="230" fill="#FFFFFF">Risk &amp; Protection</text>
+            </g>
+            <g fill="none" stroke="#111111" stroke-opacity="0.30">
+              <rect x="196" y="12" width="524" height="42" rx="8"/>
+              <rect x="196" y="60" width="524" height="42" rx="8"/>
+              <rect x="196" y="108" width="524" height="42" rx="8"/>
+              <rect x="196" y="156" width="524" height="42" rx="8"/>
+              <rect x="196" y="204" width="524" height="42" rx="8"/>
+            </g>
+            <g font-size="12" fill="#111111" text-anchor="start">
+              <text x="212" y="38">Scope of Work · Acceptance Criteria · Change Orders · Deliverables Schedule</text>
+              <text x="212" y="86">Payment Terms · Termination for Convenience · Termination for Cause</text>
+              <text x="212" y="134">IP Assignment · License vs. Assignment · Work Made for Hire · Source Escrow</text>
+              <text x="212" y="182">SLA · RTO / RPO · Maintenance Window · Documentation &amp; Handover</text>
+              <text x="212" y="230">Warranty · Indemnification · Limitation of Liability · Confidentiality / DPA</text>
+            </g>
+            <text x="0" y="276" font-size="11" fill="#686868">A typical software vendor contract, read top to bottom</text>
+          </svg>
+          <figcaption class="post__fig-cap">Five sections, five families of terms. Read every one — but read the middle two twice.</figcaption>
+        </figure>
+
+        <h2>Scope, delivery, and change</h2>
+
+        <p>This is where a project either stays on the rails or quietly drifts. A loose <strong>Scope of Work</strong> is the single most common source of disputes — not because either side is acting in bad faith, but because "build us a dashboard" means something different to everyone in the room. Look for a defined <strong>Deliverables Schedule</strong> and <strong>Acceptance Criteria</strong> precise enough that you could hand them to a stranger and get the same verdict on whether the work is done. And make sure there's an actual <strong>Change Order</strong> process — without one, "just one more small thing" becomes an unpaid, unbounded habit.</p>
+
+        <h2>Ownership and intellectual property</h2>
+
+        <p>If a vendor builds your core product, you want to <em>own</em> it — not rent the right to use it. That distinction lives in a handful of words buried in the IP section: <strong>IP Assignment</strong> transfers ownership to you; a <strong>License</strong> leaves the vendor holding it. <strong>Work Made for Hire</strong> language helps establish you as the original owner under U.S. copyright law, but it doesn't apply automatically to every kind of work — it has to be stated. And for anything business-critical, <strong>Source Code Escrow</strong> is cheap insurance: a neutral third party holds a current copy of the code, so you're not stranded if the vendor is acquired, shuts down, or simply stops answering emails.</p>
+
+        <blockquote>If you can't say in one sentence who owns the code after the invoice is paid, that's the sentence to get in writing before the next one.</blockquote>
+
+        <h2>Service, support, and risk</h2>
+
+        <p>Once something ships, the contract's job shifts from "what gets built" to "what happens when it breaks." A <strong>Service Level Agreement</strong> turns a vague promise of reliability into a measurable one — uptime percentage, response time, resolution time. <strong>RTO</strong> and <strong>RPO</strong> quietly define what "disaster recovery" actually means for you: how long you're down, and how much data you could lose. And the risk-allocation terms — <strong>Warranty</strong>, <strong>Indemnification</strong>, and <strong>Limitation of Liability</strong> — decide who pays, and how much, when something goes wrong. A low liability cap can mean the vendor's total exposure is smaller than the damage a bad release could cause you.</p>
+
+        <h2>The glossary</h2>
+
+        <p>Here are the twenty terms worth knowing before you sign — in plain English, and why each one is worth a second read.</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Term</th>
+                <th>Plain meaning</th>
+                <th>Why it matters</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Scope of Work (SOW)</td><td>What's actually being built, written down</td><td>Prevents "I thought that was included"</td></tr>
+              <tr><td>Acceptance Criteria</td><td>The specific test a deliverable must pass</td><td>Defines the moment risk and payment shift to you</td></tr>
+              <tr><td>Change Order</td><td>The formal process for adding or altering scope</td><td>Stops "one small thing" from becoming free labor</td></tr>
+              <tr><td>Deliverables Schedule</td><td>A dated list of what ships when</td><td>Turns "soon" into something you can hold them to</td></tr>
+              <tr><td>IP Assignment</td><td>Ownership of the custom code transfers to you</td><td>Without it, you may be licensing code you paid to build</td></tr>
+              <tr><td>License (vs. Assignment)</td><td>You get rights to use it; the vendor keeps ownership</td><td>Fine for shared tools, risky for your core product</td></tr>
+              <tr><td>Work Made for Hire</td><td>A legal basis for you being the original owner</td><td>Matters most in the U.S.; doesn't apply automatically</td></tr>
+              <tr><td>Source Code Escrow</td><td>A third party holds a current copy of the source</td><td>Protects you if the vendor disappears or is acquired</td></tr>
+              <tr><td>Service Level Agreement (SLA)</td><td>A measurable promise about uptime or response time</td><td>Turns "we'll take care of it" into something enforceable</td></tr>
+              <tr><td>RTO / RPO</td><td>How fast systems recover, how much data could be lost</td><td>The real, specific definition of "disaster recovery"</td></tr>
+              <tr><td>Maintenance Window</td><td>Pre-agreed time the vendor can take systems down</td><td>Avoids surprise outages during business hours</td></tr>
+              <tr><td>Warranty Period</td><td>Window after delivery when defects are fixed for free</td><td>Covers you right after launch, when bugs surface</td></tr>
+              <tr><td>Indemnification</td><td>The vendor covers costs if their work causes you legal harm</td><td>Shifts risk back to the party that created it</td></tr>
+              <tr><td>Limitation of Liability</td><td>The cap on what a vendor owes if things go wrong</td><td>Can quietly cap your damages at the contract price</td></tr>
+              <tr><td>Termination for Convenience</td><td>Either side can end the deal without cause, with notice</td><td>Your exit if the relationship just isn't working</td></tr>
+              <tr><td>Termination for Cause</td><td>Ending the contract over a specific breach</td><td>Protects you from a vendor who isn't delivering</td></tr>
+              <tr><td>Non-Solicitation / Non-Compete</td><td>Limits on hiring the vendor's staff or them competing</td><td>Worth reading closely if you might want to hire later</td></tr>
+              <tr><td>Confidentiality / NDA</td><td>Both sides agree to protect sensitive information</td><td>Should already cover your data, code, and business plans</td></tr>
+              <tr><td>Data Processing Agreement (DPA)</td><td>Terms governing how a vendor handles personal data</td><td>Required if the vendor touches customer or employee data</td></tr>
+              <tr><td>Documentation &amp; Handover</td><td>What you receive at the end: code, credentials, runbooks</td><td>Determines whether you can actually leave if you need to</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2>Reading a contract with this list in hand</h2>
+
+        <p>You don't need to interrogate every clause with equal intensity. In practice, four questions do most of the work: Do I own what I'm paying for? What happens if this vendor disappears tomorrow? What's the actual, measurable promise behind "reliable"? And how hard is it to leave if this doesn't work out? Every term above answers one of those four questions. If a contract leaves any of them vague, that's not a reason to walk away — it's exactly the sentence to ask the vendor to clarify before you sign.</p>
+
+        <p>A good vendor won't flinch at any of these questions. The ones worth avoiding are the ones who do.</p>
+      </div>
+
+      <div class="post__cta">
+        <h2>Reviewing a software contract and want a second set of eyes?</h2>
+        <p>Datreon helps buyers read vendor agreements the way an engineering team would — scope, ownership, and risk, in plain English.</p>
+        <a href="/#contact" class="btn btn--fill btn--lg">Start a Conversation</a>
+      </div>
+
+      <a href="/blog" class="post__back"><span aria-hidden="true">←</span> All insights</a>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <div class="nav__brand">
+          <img class="nav__mark" src="/assets/datreon-icon.png" alt="" />
+          <img class="nav__wordmark" src="/assets/datreon-wordmark.png" alt="Datreon" />
+        </div>
+        <p class="footer__tagline">Engineering Intelligence. Delivering Impact.</p>
+      </div>
+      <nav class="footer__links" aria-label="Footer">
+        <a href="/#services">Services</a>
+        <a href="/#work">Work</a>
+        <a href="/#about">About</a>
+        <a href="/blog">Insights</a>
+        <a href="/#contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </nav>
+      <div class="footer__social">
+        <a href="https://www.linkedin.com/company/datreon" aria-label="Datreon on LinkedIn" rel="noopener" target="_blank">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M4.98 3.5C4.98 4.88 3.87 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1s2.48 1.12 2.48 2.5zM.2 8h4.6v14.8H.2V8zm7.6 0h4.4v2h.06c.61-1.16 2.11-2.38 4.35-2.38 4.65 0 5.51 3.06 5.51 7.04v8.14h-4.6v-7.2c0-1.72-.03-3.93-2.4-3.93-2.4 0-2.77 1.87-2.77 3.8v7.33H7.8V8z"/></svg>
+        </a>
+        <span class="footer__domain">datreon.tech</span>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <p>© 2026 Datreon · Chesapeake, Virginia</p>
+    </div>
+  </footer>
+
+</body>
+</html>
